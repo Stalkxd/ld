@@ -1,0 +1,16 @@
+vertexlitgeneric
+{
+$basetexture "models\cpthazama\l4d2\jockey\jockey_body_color"
+$bumpmap "models\cpthazama\l4d2\jockey\jockey_body_normal"
+$halflambert 0
+$ambientocclusion 1
+$lightwarptexture "models\cpthazama\l4d2\gambler_head_wrp"
+	"$phongexponenttexture" "vj_base/exponent"
+
+	
+	"$phong"				"1"
+	"$phongexponent"		"30"
+	"$phongboost"			"10"
+	"$phongfresnelranges"	"[0.67 0.83 1]"
+	"$phongalbedotint"		"1"
+}

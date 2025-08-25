@@ -1,0 +1,17 @@
+VertexLitGeneric
+{
+$baseTexture "models\cpthazama\l4d2\boomer/boomer_color"
+$bumpmap "models\cpthazama\l4d2\boomer/boomer_normal"
+$allowdiffusemodulation 0
+$lightwarptexture "models\cpthazama\l4d2\coach_head_wrp"
+$halflambert 0
+$ambientocclusion 1
+	"$phongexponenttexture" "vj_base/exponent"
+
+	
+	"$phong"				"1"
+	"$phongexponent"		"30"
+	"$phongboost"			"20"
+	"$phongfresnelranges"	"[0.67 0.83 1]"
+	"$phongalbedotint"		"1"
+}

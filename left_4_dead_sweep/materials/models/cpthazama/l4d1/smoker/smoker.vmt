@@ -1,0 +1,14 @@
+VertexLitGeneric
+{
+$baseTexture "models/cpthazama/l4d1/smoker/Smoker"
+$bumpmap "models/cpthazama/l4d1/smoker/Smoker_normal"
+
+	"$phongexponenttexture" "vj_base/exponent"
+
+	
+	"$phong"				"1"
+	"$phongexponent"		"15"
+	"$phongboost"			"3"
+	"$phongfresnelranges"	"[0.67 0.83 1]"
+	"$phongalbedotint"		"1"
+}

@@ -1,0 +1,25 @@
+vertexlitgeneric
+{
+$basetexture "models\cpthazama\l4d2\spitter\spitter_color"
+$bumpmap "models\cpthazama\l4d2\spitter\spitter_normal"
+$halflambert 1
+$ambientocclusion 1
+	"$phongexponenttexture" "vj_base/exponent"
+
+	
+	"$phong"				"1"
+	"$phongexponent"		"10"
+	"$phongboost"			"100"
+	"$phongfresnelranges"	"[0.67 0.83 1]"
+	"$phongalbedotint"		"1"
+
+
+
+
+$envmap env_cubemap
+
+$envmaptint "[.1 .1 .1]"
+
+
+
+}

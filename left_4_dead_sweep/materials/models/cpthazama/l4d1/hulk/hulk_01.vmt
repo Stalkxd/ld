@@ -1,0 +1,14 @@
+VertexLitGeneric
+{
+$baseTexture "models/cpthazama/l4d1/hulk/Hulk_01"
+$bumpmap "models/cpthazama/l4d1/hulk/Hulk_01_normal"
+$ambientocclusion 1
+	"$phongexponenttexture" "vj_base/exponent"
+
+	
+	"$phong"				"1"
+	"$phongexponent"		"30"
+	"$phongboost"			"5"
+	"$phongfresnelranges"	"[0.67 0.83 1]"
+	"$phongalbedotint"		"1"
+}

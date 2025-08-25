@@ -1,0 +1,12 @@
+VertexLitGeneric
+{
+$baseTexture "models\cpthazama\l4d2\boomer/Boomer_exploded_01"
+	"$phongexponenttexture" "vj_base/exponent"
+
+	
+	"$phong"				"1"
+	"$phongexponent"		"30"
+	"$phongboost"			"50"
+	"$phongfresnelranges"	"[0.67 0.83 1]"
+	"$phongalbedotint"		"1"
+}

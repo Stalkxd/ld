@@ -1,0 +1,26 @@
+vertexlitgeneric
+
+{
+$baseTexture "models\cpthazama\l4d2\hunter\hunter_01"
+$bumpmap "models\cpthazama\l4d2\hunter\hunter_normal"
+$halflambert 0
+
+
+$allowdiffusemodulation 0
+$lightwarptexture "models\cpthazama\l4d2\coach_head_wrp"
+$detail "models\cpthazama\l4d2\hunter\hunter_01_detail"
+$detailscale 2
+$detailblendfactor 0.5
+$detailblendmode 0
+$detailAmount 0
+$ambientocclusion 1
+	"$phongexponenttexture" "vj_base/exponent"
+
+	
+	"$phong"				"1"
+	"$phongexponent"		"30"
+	"$phongboost"			"50"
+	"$phongfresnelranges"	"[0.67 0.83 1]"
+	"$phongalbedotint"		"1"
+
+}
